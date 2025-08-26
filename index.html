@@ -1,0 +1,267 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygamy Relationships</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #121212;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            color: #fff;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+
+        .section {
+            margin-bottom: 50px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        .section-title {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            color: #00ff88;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .section-title:hover {
+            transform: scale(1.05);
+            text-shadow: 0 0 15px rgba(0, 255, 136, 0.7);
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 255, 136, 0.2);
+        }
+
+        .card-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            filter: saturate(1.2);
+            transition: all 0.3s ease;
+        }
+
+        .glow-effect {
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                filter: saturate(1.2) brightness(1);
+                box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+            }
+            to {
+                filter: saturate(1.5) brightness(1.1);
+                box-shadow: 0 0 20px rgba(0, 255, 136, 0.6), 0 0 40px rgba(0, 255, 136, 0.4);
+            }
+        }
+
+        .card-text {
+            font-size: 1.1em;
+            line-height: 1.6;
+            color: #e0e0e0;
+        }
+
+        .highlight-green {
+            color: #00ff88;
+            font-weight: bold;
+        }
+
+        .highlight-red {
+            color: #ff5555;
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #888;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .section-title {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Relationship Dynamics & Polygamy</h1>
+        
+        <!-- Polygamy Section -->
+        <div class="section">
+            <h2 class="section-title" onclick="speakText('Polygamy is a valid relationship choice for consenting adults who choose this path')">Polygamy Relationships</h2>
+            <div class="content-grid">
+                <div class="card" onclick="speakText('Polygamy allows for multiple committed partners in a consensual arrangement')">
+                    <img src="https://picsum.photos/seed/polygamy1/400/200.jpg" alt="Polygamy Family" class="card-image glow-effect">
+                    <div class="card-text">
+                        <span class="highlight-green">POLYGAMY</span> represents modern relationship choices where multiple partners commit to each other consensually.
+                    </div>
+                </div>
+                <div class="card" onclick="speakText('Successful polygamous relationships require open communication and mutual respect among all partners')">
+                    <img src="https://picsum.photos/seed/polygamy2/400/200.jpg" alt="Consensual Relationship" class="card-image glow-effect">
+                    <div class="card-text">
+                        <span class="highlight-green">GREEN FLAGS:</span> Open communication, mutual respect, and shared values are key indicators of healthy polygamous relationships.
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Concubinage vs Move On Section -->
+        <div class="section">
+            <h2 class="section-title" onclick="speakText('Concubinage refers to historical or cultural practices involving secondary partnerships, while moving on represents personal growth')">Concubinage vs Moving On</h2>
+            <div class="content-grid">
+                <div class="card" onclick="speakText('Concubinage historically referred to recognized secondary partnerships in certain cultures')">
+                    <img src="https://picsum.photos/seed/concubine1/400/200.jpg" alt="Historical Partnership" class="card-image glow-effect">
+                    <div class="card-text">
+                        <span class="highlight-green">CONCUBINAGE:</span> Historical practice where secondary partnerships were acknowledged in certain societies.
+                    </div>
+                </div>
+                <div class="card" onclick="speakText('Moving on from unhealthy relationships is essential for personal growth and finding healthier connections')">
+                    <img src="https://picsum.photos/seed/moveon1/400/200.jpg" alt="Personal Growth" class="card-image glow-effect">
+                    <div class="card-text">
+                        <span class="highlight-green">MOVING ON:</span> Successful individuals recognize when relationships no longer serve their well-being and make conscious decisions to grow.
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Adultery Section -->
+        <div class="section">
+            <h2 class="section-title" onclick="speakText('Adultery involves breaking trust and commitment in relationships without consent')">Adultery - Wrong People</h2>
+            <div class="content-grid">
+                <div class="card" onclick="speakText('Adultery breaks the fundamental trust in any relationship, whether monogamous or otherwise')">
+                    <img src="https://picsum.photos/seed/adultery1/400/200.jpg" alt="Broken Trust" class="card-image glow-effect">
+                    <div class="card-text">
+                        <span class="highlight-red">ADULTERY:</span> Represents broken commitments and lack of honesty in relationships.
+                    </div>
+                </div>
+                <div class="card" onclick="speakText('Recognizing and moving away from toxic relationship patterns is crucial for emotional health')">
+                    <img src="https://picsum.photos/seed/toxic1/400/200.jpg" alt="Toxic Relationships" class="card-image glow-effect">
+                    <div class="card-text">
+                        <span class="highlight-red">MOVE ON FROM:</span> Individuals who engage in deceitful behaviors without regard for others' feelings.
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Monogamy vs Bigamy Section -->
+        <div class="section">
+            <h2 class="section-title" onclick="speakText('Monogamy is one partner, while bigamy is marrying multiple spouses illegally')">Ex Monogamy vs Ex Bigamy</h2>
+            <div class="content-grid">
+                <div class="card" onclick="speakText('Monogamy involves exclusive partnership with one person, but can sometimes limit personal growth')">
+                    <img src="https://picsum.photos/seed/monogamy1/400/200.jpg" alt="Monogamous Couple" class="card-image glow-effect">
+                    <div class="card-text">
+                        <span class="highlight-red">EX MONOGAMY:</span> While once considered the norm, restrictive monogamous relationships may not suit everyone's needs.
+                    </div>
+                </div>
+                <div class="card" onclick="speakText('Bigamy is illegal in most places and involves marrying multiple spouses without disclosure')">
+                    <img src="https://picsum.photos/seed/bigamy1/400/200.jpg" alt="Illegal Marriage" class="card-image glow-effect">
+                    <div class="card-text">
+                        <span class="highlight-red">EX BIGAMY:</span> Unlawful practice of marrying multiple people simultaneously without proper legal dissolution.
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Click on any text or image to hear AI voice explanations about these relationship dynamics.</p>
+        </div>
+    </div>
+
+    <script>
+        // Function to speak text using Web Speech API
+        function speakText(text) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'en-US';
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                utterance.volume = 1;
+                
+                // Cancel any ongoing speech
+                speechSynthesis.cancel();
+                
+                // Speak the new text
+                speechSynthesis.speak(utterance);
+            } else {
+                console.log("Speech synthesis not supported in this browser");
+            }
+        }
+
+        // Add click event listeners to section titles
+        document.querySelectorAll('.section-title').forEach(title => {
+            title.addEventListener('click', function() {
+                const text = this.textContent;
+                speakText(text);
+            });
+        });
+
+        // Add hover effects to cards
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+                this.style.boxShadow = '0 10px 25px rgba(0, 255, 136, 0.3)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = 'none';
+            });
+        });
+    </script>
+</body>
+</html>
